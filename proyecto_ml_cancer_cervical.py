@@ -151,7 +151,7 @@ df_resultados = pd.DataFrame(metricas_modelos)
 # REALIZADO POR: PAREDES CACERES AIDAN JAMYL
 
 print("--- TABLA COMPARATIVA DE MODELOS PREVENTIVOS ---")
-display(df_resultados)
+print(df_resultados.to_string(index=False))
 
 fig, axes = plt.subplots(1, 2, figsize=(14, 5))
 
